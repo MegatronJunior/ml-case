@@ -1,0 +1,61 @@
+model,session,variant,n,macro_f1
+Expert baseline,external-a-01,A,48,0.7606246218995765
+Expert baseline,external-a-02,A,52,0.8233465608465609
+Expert baseline,external-b-strong-01,B-strong,24,0.635989010989011
+Expert baseline,external-b-strong-02,B-strong,28,0.6845238095238094
+Expert baseline,external-b-weak-01,B-weak,24,0.6458333333333334
+Expert baseline,external-b-weak-02,B-weak,24,0.5476674641148325
+Logistic Regression,external-a-01,A,48,0.784040034040034
+Logistic Regression,external-a-02,A,52,0.805827505827506
+Logistic Regression,external-b-strong-01,B-strong,24,0.5916666666666667
+Logistic Regression,external-b-strong-02,B-strong,28,0.6992424242424243
+Logistic Regression,external-b-weak-01,B-weak,24,0.48143939393939394
+Logistic Regression,external-b-weak-02,B-weak,24,0.5475051264524948
+SVM,external-a-01,A,48,0.7676515151515152
+SVM,external-a-02,A,52,0.7870279146141216
+SVM,external-b-strong-01,B-strong,24,0.6287878787878788
+SVM,external-b-strong-02,B-strong,28,0.6992424242424243
+SVM,external-b-weak-01,B-weak,24,0.47517188693659285
+SVM,external-b-weak-02,B-weak,24,0.5793233082706767
+KNN,external-a-01,A,48,0.8485858585858586
+KNN,external-a-02,A,52,0.7675375773651636
+KNN,external-b-strong-01,B-strong,24,0.6761904761904762
+KNN,external-b-strong-02,B-strong,28,0.7733828671328672
+KNN,external-b-weak-01,B-weak,24,0.47517188693659285
+KNN,external-b-weak-02,B-weak,24,0.5215311004784688
+Decision Tree,external-a-01,A,48,0.7474120082815735
+Decision Tree,external-a-02,A,52,0.8669283413848631
+Decision Tree,external-b-strong-01,B-strong,24,0.7564935064935064
+Decision Tree,external-b-strong-02,B-strong,28,0.7474358974358974
+Decision Tree,external-b-weak-01,B-weak,24,0.4457601222307105
+Decision Tree,external-b-weak-02,B-weak,24,0.5095238095238095
+Random Forest,external-a-01,A,48,0.804039408866995
+Random Forest,external-a-02,A,52,0.866365663322185
+Random Forest,external-b-strong-01,B-strong,24,0.6287878787878788
+Random Forest,external-b-strong-02,B-strong,28,0.7777777777777778
+Random Forest,external-b-weak-01,B-weak,24,0.5520949638596697
+Random Forest,external-b-weak-02,B-weak,24,0.5530075187969924
+Gradient Boosting,external-a-01,A,48,0.7843406593406593
+Gradient Boosting,external-a-02,A,52,0.8641025641025641
+Gradient Boosting,external-b-strong-01,B-strong,24,0.6287878787878788
+Gradient Boosting,external-b-strong-02,B-strong,28,0.7050116550116551
+Gradient Boosting,external-b-weak-01,B-weak,24,0.5520949638596697
+Gradient Boosting,external-b-weak-02,B-weak,24,0.5138888888888888
+Voting (LR + SVM + KNN),external-a-01,A,48,0.803131313131313
+Voting (LR + SVM + KNN),external-a-02,A,52,0.7878787878787878
+Voting (LR + SVM + KNN),external-b-strong-01,B-strong,24,0.5916666666666667
+Voting (LR + SVM + KNN),external-b-strong-02,B-strong,28,0.6992424242424243
+Voting (LR + SVM + KNN),external-b-weak-01,B-weak,24,0.47517188693659285
+Voting (LR + SVM + KNN),external-b-weak-02,B-weak,24,0.5793233082706767
+Voting (LR + RF + GB),external-a-01,A,48,0.7843406593406593
+Voting (LR + RF + GB),external-a-02,A,52,0.845
+Voting (LR + RF + GB),external-b-strong-01,B-strong,24,0.6287878787878788
+Voting (LR + RF + GB),external-b-strong-02,B-strong,28,0.7334529505582138
+Voting (LR + RF + GB),external-b-weak-01,B-weak,24,0.5520949638596697
+Voting (LR + RF + GB),external-b-weak-02,B-weak,24,0.5530075187969924
+Voting (5 models),external-a-01,A,48,0.8266114561766735
+Voting (5 models),external-a-02,A,52,0.8090579710144927
+Voting (5 models),external-b-strong-01,B-strong,24,0.6287878787878788
+Voting (5 models),external-b-strong-02,B-strong,28,0.6992424242424243
+Voting (5 models),external-b-weak-01,B-weak,24,0.47517188693659285
+Voting (5 models),external-b-weak-02,B-weak,24,0.5825396825396825

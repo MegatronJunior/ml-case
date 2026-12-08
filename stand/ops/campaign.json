@@ -1,0 +1,10 @@
+[
+  {"name": "check-v2-r2", "split": "pilot", "per_class": 2, "seed": 20261212},
+  {"name": "train-01", "split": "train", "per_class": 50, "seed": 20261205},
+  {"name": "validation-01", "split": "validation", "per_class": 25, "seed": 20261208},
+  {"name": "test-01", "split": "test", "per_class": 25, "seed": 20261210},
+  {"name": "train-02", "split": "train", "per_class": 50, "seed": 20261206},
+  {"name": "validation-02", "split": "validation", "per_class": 25, "seed": 20261209},
+  {"name": "test-02", "split": "test", "per_class": 25, "seed": 20261211},
+  {"name": "train-03", "split": "train", "per_class": 50, "seed": 20261207}
+]

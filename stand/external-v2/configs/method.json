@@ -1,0 +1,18 @@
+{
+  "before_count": 4,
+  "idle_count": 16,
+  "loaded_max_count": 30,
+  "recovery_count": 16,
+  "after_count": 4,
+  "interval": 0.5,
+  "phase_seconds": 0,
+  "http_timeout": 3,
+  "connect_timeout": 2,
+  "download_timeout": 18,
+  "download_bytes": 8388608,
+  "settle": 1.5,
+  "cooldown": 1,
+  "retries": 3,
+  "ssh_window": 180,
+  "retry_delay": 5
+}

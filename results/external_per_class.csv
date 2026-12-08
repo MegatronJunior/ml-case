@@ -1,0 +1,161 @@
+class,precision,recall,f1,support,model,scope
+no_injected_fault,0.7358490566037735,0.78,0.7572815533980582,50,Expert baseline,External all
+competing_traffic,0.7924528301886793,0.84,0.8155339805825242,50,Expert baseline,External all
+noncongestion_loss,0.7291666666666666,0.7,0.7142857142857143,50,Expert baseline,External all
+rate_limit,0.6086956521739131,0.56,0.5833333333333334,50,Expert baseline,External all
+no_injected_fault,0.8636363636363636,0.76,0.8085106382978723,25,Expert baseline,A
+competing_traffic,0.875,0.84,0.8571428571428571,25,Expert baseline,A
+noncongestion_loss,0.7419354838709677,0.92,0.8214285714285714,25,Expert baseline,A
+rate_limit,0.7391304347826086,0.68,0.7083333333333334,25,Expert baseline,A
+no_injected_fault,0.5217391304347826,1.0,0.6857142857142857,12,Expert baseline,B-weak
+competing_traffic,1.0,0.9166666666666666,0.9565217391304348,12,Expert baseline,B-weak
+noncongestion_loss,0.75,0.25,0.375,12,Expert baseline,B-weak
+rate_limit,0.4,0.3333333333333333,0.36363636363636365,12,Expert baseline,B-weak
+no_injected_fault,1.0,0.6153846153846154,0.7619047619047619,13,Expert baseline,B-strong
+competing_traffic,0.5555555555555556,0.7692307692307693,0.6451612903225806,13,Expert baseline,B-strong
+noncongestion_loss,0.6923076923076923,0.6923076923076923,0.6923076923076923,13,Expert baseline,B-strong
+rate_limit,0.5384615384615384,0.5384615384615384,0.5384615384615384,13,Expert baseline,B-strong
+no_injected_fault,0.7192982456140351,0.82,0.7663551401869159,50,Logistic Regression,External all
+competing_traffic,0.7543859649122807,0.86,0.8037383177570093,50,Logistic Regression,External all
+noncongestion_loss,0.8717948717948718,0.68,0.7640449438202247,50,Logistic Regression,External all
+rate_limit,0.48936170212765956,0.46,0.4742268041237113,50,Logistic Regression,External all
+no_injected_fault,0.8076923076923077,0.84,0.8235294117647058,25,Logistic Regression,A
+competing_traffic,0.8518518518518519,0.92,0.8846153846153846,25,Logistic Regression,A
+noncongestion_loss,0.8333333333333334,0.8,0.8163265306122449,25,Logistic Regression,A
+rate_limit,0.6956521739130435,0.64,0.6666666666666666,25,Logistic Regression,A
+no_injected_fault,0.5217391304347826,1.0,0.6857142857142857,12,Logistic Regression,B-weak
+competing_traffic,1.0,0.8333333333333334,0.9090909090909091,12,Logistic Regression,B-weak
+noncongestion_loss,1.0,0.08333333333333333,0.15384615384615385,12,Logistic Regression,B-weak
+rate_limit,0.2857142857142857,0.3333333333333333,0.3076923076923077,12,Logistic Regression,B-weak
+no_injected_fault,1.0,0.6153846153846154,0.7619047619047619,13,Logistic Regression,B-strong
+competing_traffic,0.5,0.7692307692307693,0.6060606060606061,13,Logistic Regression,B-strong
+noncongestion_loss,0.9285714285714286,1.0,0.9629629629629629,13,Logistic Regression,B-strong
+rate_limit,0.3,0.23076923076923078,0.2608695652173913,13,Logistic Regression,B-strong
+no_injected_fault,0.711864406779661,0.84,0.7706422018348624,50,SVM,External all
+competing_traffic,0.7678571428571429,0.86,0.8113207547169812,50,SVM,External all
+noncongestion_loss,0.8888888888888888,0.64,0.7441860465116279,50,SVM,External all
+rate_limit,0.4897959183673469,0.48,0.48484848484848486,50,SVM,External all
+no_injected_fault,0.8076923076923077,0.84,0.8235294117647058,25,SVM,A
+competing_traffic,0.88,0.88,0.88,25,SVM,A
+noncongestion_loss,0.8571428571428571,0.72,0.782608695652174,25,SVM,A
+rate_limit,0.6071428571428571,0.68,0.6415094339622641,25,SVM,A
+no_injected_fault,0.5,1.0,0.6666666666666666,12,SVM,B-weak
+competing_traffic,1.0,0.9166666666666666,0.9565217391304348,12,SVM,B-weak
+noncongestion_loss,1.0,0.08333333333333333,0.15384615384615385,12,SVM,B-weak
+rate_limit,0.3333333333333333,0.3333333333333333,0.3333333333333333,12,SVM,B-weak
+no_injected_fault,1.0,0.6923076923076923,0.8181818181818182,13,SVM,B-strong
+competing_traffic,0.5,0.7692307692307693,0.6060606060606061,13,SVM,B-strong
+noncongestion_loss,0.9285714285714286,1.0,0.9629629629629629,13,SVM,B-strong
+rate_limit,0.3333333333333333,0.23076923076923078,0.2727272727272727,13,SVM,B-strong
+no_injected_fault,0.7166666666666667,0.86,0.7818181818181819,50,KNN,External all
+competing_traffic,0.8235294117647058,0.84,0.8316831683168316,50,KNN,External all
+noncongestion_loss,0.7954545454545454,0.7,0.7446808510638298,50,KNN,External all
+rate_limit,0.5777777777777777,0.52,0.5473684210526316,50,KNN,External all
+no_injected_fault,0.8076923076923077,0.84,0.8235294117647058,25,KNN,A
+competing_traffic,0.9166666666666666,0.88,0.8979591836734694,25,KNN,A
+noncongestion_loss,0.7857142857142857,0.88,0.8301886792452831,25,KNN,A
+rate_limit,0.7272727272727273,0.64,0.6808510638297872,25,KNN,A
+no_injected_fault,0.5,1.0,0.6666666666666666,12,KNN,B-weak
+competing_traffic,1.0,0.8333333333333334,0.9090909090909091,12,KNN,B-weak
+noncongestion_loss,0.0,0.0,0.0,12,KNN,B-weak
+rate_limit,0.38461538461538464,0.4166666666666667,0.4,12,KNN,B-weak
+no_injected_fault,1.0,0.7692307692307693,0.8695652173913043,13,KNN,B-strong
+competing_traffic,0.5882352941176471,0.7692307692307693,0.6666666666666666,13,KNN,B-strong
+noncongestion_loss,0.8666666666666667,1.0,0.9285714285714286,13,KNN,B-strong
+rate_limit,0.5,0.38461538461538464,0.43478260869565216,13,KNN,B-strong
+no_injected_fault,0.7213114754098361,0.88,0.7927927927927928,50,Decision Tree,External all
+competing_traffic,0.78,0.78,0.78,50,Decision Tree,External all
+noncongestion_loss,0.8571428571428571,0.6,0.7058823529411765,50,Decision Tree,External all
+rate_limit,0.6111111111111112,0.66,0.6346153846153846,50,Decision Tree,External all
+no_injected_fault,0.8076923076923077,0.84,0.8235294117647058,25,Decision Tree,A
+competing_traffic,0.9090909090909091,0.8,0.851063829787234,25,Decision Tree,A
+noncongestion_loss,0.8148148148148148,0.88,0.8461538461538461,25,Decision Tree,A
+rate_limit,0.72,0.72,0.72,25,Decision Tree,A
+no_injected_fault,0.4782608695652174,0.9166666666666666,0.6285714285714286,12,Decision Tree,B-weak
+competing_traffic,1.0,0.75,0.8571428571428571,12,Decision Tree,B-weak
+noncongestion_loss,0.0,0.0,0.0,12,Decision Tree,B-weak
+rate_limit,0.375,0.5,0.42857142857142855,12,Decision Tree,B-weak
+no_injected_fault,1.0,0.9230769230769231,0.96,13,Decision Tree,B-strong
+competing_traffic,0.5263157894736842,0.7692307692307693,0.625,13,Decision Tree,B-strong
+noncongestion_loss,1.0,0.6153846153846154,0.7619047619047619,13,Decision Tree,B-strong
+rate_limit,0.6923076923076923,0.6923076923076923,0.6923076923076923,13,Decision Tree,B-strong
+no_injected_fault,0.6949152542372882,0.82,0.7522935779816514,50,Random Forest,External all
+competing_traffic,0.8148148148148148,0.88,0.8461538461538461,50,Random Forest,External all
+noncongestion_loss,0.8863636363636364,0.78,0.8297872340425532,50,Random Forest,External all
+rate_limit,0.5813953488372093,0.5,0.5376344086021505,50,Random Forest,External all
+no_injected_fault,0.8076923076923077,0.84,0.8235294117647058,25,Random Forest,A
+competing_traffic,0.9565217391304348,0.88,0.9166666666666666,25,Random Forest,A
+noncongestion_loss,0.8275862068965517,0.96,0.8888888888888888,25,Random Forest,A
+rate_limit,0.7727272727272727,0.68,0.723404255319149,25,Random Forest,A
+no_injected_fault,0.4583333333333333,0.9166666666666666,0.6111111111111112,12,Random Forest,B-weak
+competing_traffic,1.0,0.9166666666666666,0.9565217391304348,12,Random Forest,B-weak
+noncongestion_loss,1.0,0.16666666666666666,0.2857142857142857,12,Random Forest,B-weak
+rate_limit,0.36363636363636365,0.3333333333333333,0.34782608695652173,12,Random Forest,B-weak
+no_injected_fault,1.0,0.6923076923076923,0.8181818181818182,13,Random Forest,B-strong
+competing_traffic,0.55,0.8461538461538461,0.6666666666666666,13,Random Forest,B-strong
+noncongestion_loss,1.0,1.0,1.0,13,Random Forest,B-strong
+rate_limit,0.4,0.3076923076923077,0.34782608695652173,13,Random Forest,B-strong
+no_injected_fault,0.7068965517241379,0.82,0.7592592592592593,50,Gradient Boosting,External all
+competing_traffic,0.7666666666666667,0.92,0.8363636363636363,50,Gradient Boosting,External all
+noncongestion_loss,0.875,0.7,0.7777777777777778,50,Gradient Boosting,External all
+rate_limit,0.5714285714285714,0.48,0.5217391304347826,50,Gradient Boosting,External all
+no_injected_fault,0.8076923076923077,0.84,0.8235294117647058,25,Gradient Boosting,A
+competing_traffic,0.8888888888888888,0.96,0.9230769230769231,25,Gradient Boosting,A
+noncongestion_loss,0.8148148148148148,0.88,0.8461538461538461,25,Gradient Boosting,A
+rate_limit,0.8,0.64,0.7111111111111111,25,Gradient Boosting,A
+no_injected_fault,0.4782608695652174,0.9166666666666666,0.6285714285714286,12,Gradient Boosting,B-weak
+competing_traffic,1.0,0.9166666666666666,0.9565217391304348,12,Gradient Boosting,B-weak
+noncongestion_loss,1.0,0.08333333333333333,0.15384615384615385,12,Gradient Boosting,B-weak
+rate_limit,0.38461538461538464,0.4166666666666667,0.4,12,Gradient Boosting,B-weak
+no_injected_fault,1.0,0.6923076923076923,0.8181818181818182,13,Gradient Boosting,B-strong
+competing_traffic,0.5,0.8461538461538461,0.6285714285714286,13,Gradient Boosting,B-strong
+noncongestion_loss,1.0,0.9230769230769231,0.96,13,Gradient Boosting,B-strong
+rate_limit,0.3333333333333333,0.23076923076923078,0.2727272727272727,13,Gradient Boosting,B-strong
+no_injected_fault,0.6949152542372882,0.82,0.7522935779816514,50,Voting (LR + SVM + KNN),External all
+competing_traffic,0.7678571428571429,0.86,0.8113207547169812,50,Voting (LR + SVM + KNN),External all
+noncongestion_loss,0.8974358974358975,0.7,0.7865168539325843,50,Voting (LR + SVM + KNN),External all
+rate_limit,0.5,0.46,0.4791666666666667,50,Voting (LR + SVM + KNN),External all
+no_injected_fault,0.7777777777777778,0.84,0.8076923076923077,25,Voting (LR + SVM + KNN),A
+competing_traffic,0.88,0.88,0.88,25,Voting (LR + SVM + KNN),A
+noncongestion_loss,0.875,0.84,0.8571428571428571,25,Voting (LR + SVM + KNN),A
+rate_limit,0.6666666666666666,0.64,0.6530612244897959,25,Voting (LR + SVM + KNN),A
+no_injected_fault,0.5,1.0,0.6666666666666666,12,Voting (LR + SVM + KNN),B-weak
+competing_traffic,1.0,0.9166666666666666,0.9565217391304348,12,Voting (LR + SVM + KNN),B-weak
+noncongestion_loss,1.0,0.08333333333333333,0.15384615384615385,12,Voting (LR + SVM + KNN),B-weak
+rate_limit,0.3333333333333333,0.3333333333333333,0.3333333333333333,12,Voting (LR + SVM + KNN),B-weak
+no_injected_fault,1.0,0.6153846153846154,0.7619047619047619,13,Voting (LR + SVM + KNN),B-strong
+competing_traffic,0.5,0.7692307692307693,0.6060606060606061,13,Voting (LR + SVM + KNN),B-strong
+noncongestion_loss,0.9285714285714286,1.0,0.9629629629629629,13,Voting (LR + SVM + KNN),B-strong
+rate_limit,0.3,0.23076923076923078,0.2608695652173913,13,Voting (LR + SVM + KNN),B-strong
+no_injected_fault,0.6949152542372882,0.82,0.7522935779816514,50,Voting (LR + RF + GB),External all
+competing_traffic,0.7719298245614035,0.88,0.822429906542056,50,Voting (LR + RF + GB),External all
+noncongestion_loss,0.8837209302325582,0.76,0.8172043010752689,50,Voting (LR + RF + GB),External all
+rate_limit,0.5609756097560976,0.46,0.5054945054945055,50,Voting (LR + RF + GB),External all
+no_injected_fault,0.8076923076923077,0.84,0.8235294117647058,25,Voting (LR + RF + GB),A
+competing_traffic,0.88,0.88,0.88,25,Voting (LR + RF + GB),A
+noncongestion_loss,0.8214285714285714,0.92,0.8679245283018868,25,Voting (LR + RF + GB),A
+rate_limit,0.7619047619047619,0.64,0.6956521739130435,25,Voting (LR + RF + GB),A
+no_injected_fault,0.4583333333333333,0.9166666666666666,0.6111111111111112,12,Voting (LR + RF + GB),B-weak
+competing_traffic,1.0,0.9166666666666666,0.9565217391304348,12,Voting (LR + RF + GB),B-weak
+noncongestion_loss,1.0,0.16666666666666666,0.2857142857142857,12,Voting (LR + RF + GB),B-weak
+rate_limit,0.36363636363636365,0.3333333333333333,0.34782608695652173,12,Voting (LR + RF + GB),B-weak
+no_injected_fault,1.0,0.6923076923076923,0.8181818181818182,13,Voting (LR + RF + GB),B-strong
+competing_traffic,0.5238095238095238,0.8461538461538461,0.6470588235294118,13,Voting (LR + RF + GB),B-strong
+noncongestion_loss,1.0,1.0,1.0,13,Voting (LR + RF + GB),B-strong
+rate_limit,0.3333333333333333,0.23076923076923078,0.2727272727272727,13,Voting (LR + RF + GB),B-strong
+no_injected_fault,0.7,0.84,0.7636363636363637,50,Voting (5 models),External all
+competing_traffic,0.7818181818181819,0.86,0.819047619047619,50,Voting (5 models),External all
+noncongestion_loss,0.9,0.72,0.8,50,Voting (5 models),External all
+rate_limit,0.5333333333333333,0.48,0.5052631578947369,50,Voting (5 models),External all
+no_injected_fault,0.8076923076923077,0.84,0.8235294117647058,25,Voting (5 models),A
+competing_traffic,0.9166666666666666,0.88,0.8979591836734694,25,Voting (5 models),A
+noncongestion_loss,0.88,0.88,0.88,25,Voting (5 models),A
+rate_limit,0.68,0.68,0.68,25,Voting (5 models),A
+no_injected_fault,0.48,1.0,0.6486486486486487,12,Voting (5 models),B-weak
+competing_traffic,1.0,0.9166666666666666,0.9565217391304348,12,Voting (5 models),B-weak
+noncongestion_loss,1.0,0.08333333333333333,0.15384615384615385,12,Voting (5 models),B-weak
+rate_limit,0.36363636363636365,0.3333333333333333,0.34782608695652173,12,Voting (5 models),B-weak
+no_injected_fault,1.0,0.6923076923076923,0.8181818181818182,13,Voting (5 models),B-strong
+competing_traffic,0.5,0.7692307692307693,0.6060606060606061,13,Voting (5 models),B-strong
+noncongestion_loss,0.9285714285714286,1.0,0.9629629629629629,13,Voting (5 models),B-strong
+rate_limit,0.3333333333333333,0.23076923076923078,0.2727272727272727,13,Voting (5 models),B-strong

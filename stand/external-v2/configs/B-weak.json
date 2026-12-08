@@ -1,0 +1,36 @@
+{
+  "base_mbps": [
+    8,
+    12,
+    16,
+    20
+  ],
+  "queue_packets": [
+    40,
+    80,
+    120,
+    200
+  ],
+  "background_pct": [
+    0,
+    15
+  ],
+  "congestion_pct": [
+    75,
+    120
+  ],
+  "loss_pct": [
+    0.1,
+    0.4
+  ],
+  "correlation_pct": [
+    0,
+    25,
+    50,
+    75
+  ],
+  "limit_pct": [
+    70,
+    80
+  ]
+}

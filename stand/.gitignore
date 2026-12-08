@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+data/
+.lab/
+client.json
+server.json
+*.pem
+*.key
+*.vless
+external-v2/sessions/
+STOP_COLLECTION

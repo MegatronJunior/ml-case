@@ -1,0 +1,161 @@
+true,no_injected_fault,competing_traffic,noncongestion_loss,rate_limit,model,scope
+no_injected_fault,39,0,3,8,Expert baseline,External all
+competing_traffic,0,42,5,3,Expert baseline,External all
+noncongestion_loss,3,5,35,7,Expert baseline,External all
+rate_limit,11,6,5,28,Expert baseline,External all
+no_injected_fault,19,0,2,4,Expert baseline,A
+competing_traffic,0,21,3,1,Expert baseline,A
+noncongestion_loss,0,1,23,1,Expert baseline,A
+rate_limit,3,2,3,17,Expert baseline,A
+no_injected_fault,12,0,0,0,Expert baseline,B-weak
+competing_traffic,0,11,1,0,Expert baseline,B-weak
+noncongestion_loss,3,0,3,6,Expert baseline,B-weak
+rate_limit,8,0,0,4,Expert baseline,B-weak
+no_injected_fault,8,0,1,4,Expert baseline,B-strong
+competing_traffic,0,10,1,2,Expert baseline,B-strong
+noncongestion_loss,0,4,9,0,Expert baseline,B-strong
+rate_limit,0,4,2,7,Expert baseline,B-strong
+no_injected_fault,41,0,1,8,Logistic Regression,External all
+competing_traffic,0,43,1,6,Logistic Regression,External all
+noncongestion_loss,4,2,34,10,Logistic Regression,External all
+rate_limit,12,12,3,23,Logistic Regression,External all
+no_injected_fault,21,0,1,3,Logistic Regression,A
+competing_traffic,0,23,0,2,Logistic Regression,A
+noncongestion_loss,1,2,20,2,Logistic Regression,A
+rate_limit,4,2,3,16,Logistic Regression,A
+no_injected_fault,12,0,0,0,Logistic Regression,B-weak
+competing_traffic,0,10,0,2,Logistic Regression,B-weak
+noncongestion_loss,3,0,1,8,Logistic Regression,B-weak
+rate_limit,8,0,0,4,Logistic Regression,B-weak
+no_injected_fault,8,0,0,5,Logistic Regression,B-strong
+competing_traffic,0,10,1,2,Logistic Regression,B-strong
+noncongestion_loss,0,0,13,0,Logistic Regression,B-strong
+rate_limit,0,10,0,3,Logistic Regression,B-strong
+no_injected_fault,42,0,1,7,SVM,External all
+competing_traffic,0,43,1,6,SVM,External all
+noncongestion_loss,5,1,32,12,SVM,External all
+rate_limit,12,12,2,24,SVM,External all
+no_injected_fault,21,0,1,3,SVM,A
+competing_traffic,0,22,0,3,SVM,A
+noncongestion_loss,1,1,18,5,SVM,A
+rate_limit,4,2,2,17,SVM,A
+no_injected_fault,12,0,0,0,SVM,B-weak
+competing_traffic,0,11,0,1,SVM,B-weak
+noncongestion_loss,4,0,1,7,SVM,B-weak
+rate_limit,8,0,0,4,SVM,B-weak
+no_injected_fault,9,0,0,4,SVM,B-strong
+competing_traffic,0,10,1,2,SVM,B-strong
+noncongestion_loss,0,0,13,0,SVM,B-strong
+rate_limit,0,10,0,3,SVM,B-strong
+no_injected_fault,43,0,1,6,KNN,External all
+competing_traffic,0,42,4,4,KNN,External all
+noncongestion_loss,6,0,35,9,KNN,External all
+rate_limit,11,9,4,26,KNN,External all
+no_injected_fault,21,0,1,3,KNN,A
+competing_traffic,0,22,2,1,KNN,A
+noncongestion_loss,1,0,22,2,KNN,A
+rate_limit,4,2,3,16,KNN,A
+no_injected_fault,12,0,0,0,KNN,B-weak
+competing_traffic,0,10,1,1,KNN,B-weak
+noncongestion_loss,5,0,0,7,KNN,B-weak
+rate_limit,7,0,0,5,KNN,B-weak
+no_injected_fault,10,0,0,3,KNN,B-strong
+competing_traffic,0,10,1,2,KNN,B-strong
+noncongestion_loss,0,0,13,0,KNN,B-strong
+rate_limit,0,7,1,5,KNN,B-strong
+no_injected_fault,44,0,2,4,Decision Tree,External all
+competing_traffic,0,39,0,11,Decision Tree,External all
+noncongestion_loss,8,6,30,6,Decision Tree,External all
+rate_limit,9,5,3,33,Decision Tree,External all
+no_injected_fault,21,0,2,2,Decision Tree,A
+competing_traffic,0,20,0,5,Decision Tree,A
+noncongestion_loss,2,1,22,0,Decision Tree,A
+rate_limit,3,1,3,18,Decision Tree,A
+no_injected_fault,11,0,0,1,Decision Tree,B-weak
+competing_traffic,0,9,0,3,Decision Tree,B-weak
+noncongestion_loss,6,0,0,6,Decision Tree,B-weak
+rate_limit,6,0,0,6,Decision Tree,B-weak
+no_injected_fault,12,0,0,1,Decision Tree,B-strong
+competing_traffic,0,10,0,3,Decision Tree,B-strong
+noncongestion_loss,0,5,8,0,Decision Tree,B-strong
+rate_limit,0,4,0,9,Decision Tree,B-strong
+no_injected_fault,41,0,2,7,Random Forest,External all
+competing_traffic,0,44,0,6,Random Forest,External all
+noncongestion_loss,6,0,39,5,Random Forest,External all
+rate_limit,12,10,3,25,Random Forest,External all
+no_injected_fault,21,0,2,2,Random Forest,A
+competing_traffic,0,22,0,3,Random Forest,A
+noncongestion_loss,1,0,24,0,Random Forest,A
+rate_limit,4,1,3,17,Random Forest,A
+no_injected_fault,11,0,0,1,Random Forest,B-weak
+competing_traffic,0,11,0,1,Random Forest,B-weak
+noncongestion_loss,5,0,2,5,Random Forest,B-weak
+rate_limit,8,0,0,4,Random Forest,B-weak
+no_injected_fault,9,0,0,4,Random Forest,B-strong
+competing_traffic,0,11,0,2,Random Forest,B-strong
+noncongestion_loss,0,0,13,0,Random Forest,B-strong
+rate_limit,0,9,0,4,Random Forest,B-strong
+no_injected_fault,41,0,2,7,Gradient Boosting,External all
+competing_traffic,0,46,0,4,Gradient Boosting,External all
+noncongestion_loss,6,2,35,7,Gradient Boosting,External all
+rate_limit,11,12,3,24,Gradient Boosting,External all
+no_injected_fault,21,0,2,2,Gradient Boosting,A
+competing_traffic,0,24,0,1,Gradient Boosting,A
+noncongestion_loss,1,1,22,1,Gradient Boosting,A
+rate_limit,4,2,3,16,Gradient Boosting,A
+no_injected_fault,11,0,0,1,Gradient Boosting,B-weak
+competing_traffic,0,11,0,1,Gradient Boosting,B-weak
+noncongestion_loss,5,0,1,6,Gradient Boosting,B-weak
+rate_limit,7,0,0,5,Gradient Boosting,B-weak
+no_injected_fault,9,0,0,4,Gradient Boosting,B-strong
+competing_traffic,0,11,0,2,Gradient Boosting,B-strong
+noncongestion_loss,0,1,12,0,Gradient Boosting,B-strong
+rate_limit,0,10,0,3,Gradient Boosting,B-strong
+no_injected_fault,41,0,1,8,Voting (LR + SVM + KNN),External all
+competing_traffic,0,43,1,6,Voting (LR + SVM + KNN),External all
+noncongestion_loss,5,1,35,9,Voting (LR + SVM + KNN),External all
+rate_limit,13,12,2,23,Voting (LR + SVM + KNN),External all
+no_injected_fault,21,0,1,3,Voting (LR + SVM + KNN),A
+competing_traffic,0,22,0,3,Voting (LR + SVM + KNN),A
+noncongestion_loss,1,1,21,2,Voting (LR + SVM + KNN),A
+rate_limit,5,2,2,16,Voting (LR + SVM + KNN),A
+no_injected_fault,12,0,0,0,Voting (LR + SVM + KNN),B-weak
+competing_traffic,0,11,0,1,Voting (LR + SVM + KNN),B-weak
+noncongestion_loss,4,0,1,7,Voting (LR + SVM + KNN),B-weak
+rate_limit,8,0,0,4,Voting (LR + SVM + KNN),B-weak
+no_injected_fault,8,0,0,5,Voting (LR + SVM + KNN),B-strong
+competing_traffic,0,10,1,2,Voting (LR + SVM + KNN),B-strong
+noncongestion_loss,0,0,13,0,Voting (LR + SVM + KNN),B-strong
+rate_limit,0,10,0,3,Voting (LR + SVM + KNN),B-strong
+no_injected_fault,41,0,2,7,Voting (LR + RF + GB),External all
+competing_traffic,0,44,0,6,Voting (LR + RF + GB),External all
+noncongestion_loss,6,1,38,5,Voting (LR + RF + GB),External all
+rate_limit,12,12,3,23,Voting (LR + RF + GB),External all
+no_injected_fault,21,0,2,2,Voting (LR + RF + GB),A
+competing_traffic,0,22,0,3,Voting (LR + RF + GB),A
+noncongestion_loss,1,1,23,0,Voting (LR + RF + GB),A
+rate_limit,4,2,3,16,Voting (LR + RF + GB),A
+no_injected_fault,11,0,0,1,Voting (LR + RF + GB),B-weak
+competing_traffic,0,11,0,1,Voting (LR + RF + GB),B-weak
+noncongestion_loss,5,0,2,5,Voting (LR + RF + GB),B-weak
+rate_limit,8,0,0,4,Voting (LR + RF + GB),B-weak
+no_injected_fault,9,0,0,4,Voting (LR + RF + GB),B-strong
+competing_traffic,0,11,0,2,Voting (LR + RF + GB),B-strong
+noncongestion_loss,0,0,13,0,Voting (LR + RF + GB),B-strong
+rate_limit,0,10,0,3,Voting (LR + RF + GB),B-strong
+no_injected_fault,42,0,1,7,Voting (5 models),External all
+competing_traffic,0,43,1,6,Voting (5 models),External all
+noncongestion_loss,6,0,36,8,Voting (5 models),External all
+rate_limit,12,12,2,24,Voting (5 models),External all
+no_injected_fault,21,0,1,3,Voting (5 models),A
+competing_traffic,0,22,0,3,Voting (5 models),A
+noncongestion_loss,1,0,22,2,Voting (5 models),A
+rate_limit,4,2,2,17,Voting (5 models),A
+no_injected_fault,12,0,0,0,Voting (5 models),B-weak
+competing_traffic,0,11,0,1,Voting (5 models),B-weak
+noncongestion_loss,5,0,1,6,Voting (5 models),B-weak
+rate_limit,8,0,0,4,Voting (5 models),B-weak
+no_injected_fault,9,0,0,4,Voting (5 models),B-strong
+competing_traffic,0,10,1,2,Voting (5 models),B-strong
+noncongestion_loss,0,0,13,0,Voting (5 models),B-strong
+rate_limit,0,10,0,3,Voting (5 models),B-strong

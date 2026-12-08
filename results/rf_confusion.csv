@@ -1,0 +1,5 @@
+true,no_injected_fault,competing_traffic,noncongestion_loss,rate_limit
+no_injected_fault,41,0,2,7
+competing_traffic,0,45,1,4
+noncongestion_loss,1,2,45,2
+rate_limit,10,2,2,36

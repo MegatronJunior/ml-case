@@ -1,0 +1,465 @@
+scope,class,feature,train_median,external_median,ks_distance
+External all,no_injected_fault,idle_mean_ms,85.83240624999999,92.9988125,0.38
+External all,no_injected_fault,idle_median_ms,96.86725000000001,103.32900000000001,0.36666666666666664
+External all,no_injected_fault,idle_p95_ms,112.264625,114.11225,0.18
+External all,no_injected_fault,idle_min_ms,54.328,54.810500000000005,0.1
+External all,no_injected_fault,idle_std_ms,23.095737450578007,22.910258281282253,0.16666666666666666
+External all,no_injected_fault,idle_ttfb_median_ms,96.72375,103.2295,0.36
+External all,no_injected_fault,idle_error_fraction,0.0,0.0,0.0
+External all,no_injected_fault,idle_success_count,16.0,16.0,0.0
+External all,no_injected_fault,loaded_mean_ms,355.8473611111111,295.63703787878785,0.12
+External all,no_injected_fault,loaded_median_ms,123.495,122.782,0.12666666666666668
+External all,no_injected_fault,loaded_p95_ms,933.528175,909.5158999999999,0.12
+External all,no_injected_fault,loaded_min_ms,61.966499999999996,72.13999999999999,0.12666666666666668
+External all,no_injected_fault,loaded_std_ms,370.7471603991082,361.2721656038206,0.1
+External all,no_injected_fault,loaded_ttfb_median_ms,121.112,120.96025,0.12666666666666668
+External all,no_injected_fault,loaded_error_fraction,0.0,0.0,0.02666666666666667
+External all,no_injected_fault,loaded_success_count,8.0,7.0,0.08666666666666667
+External all,no_injected_fault,recovery_mean_ms,86.18168750000001,90.85012499999999,0.20666666666666667
+External all,no_injected_fault,recovery_median_ms,96.557,100.57025,0.23333333333333334
+External all,no_injected_fault,recovery_p95_ms,111.53025,112.34100000000001,0.13333333333333333
+External all,no_injected_fault,recovery_min_ms,54.4345,54.1685,0.13333333333333333
+External all,no_injected_fault,recovery_std_ms,23.002754323762883,23.20282055580532,0.09333333333333334
+External all,no_injected_fault,recovery_ttfb_median_ms,96.40875,100.4615,0.23333333333333334
+External all,no_injected_fault,recovery_error_fraction,0.0,0.0,0.0
+External all,no_injected_fault,recovery_success_count,16.0,16.0,0.0
+External all,no_injected_fault,download_bytes,8388608.0,8388608.0,0.06
+External all,no_injected_fault,download_seconds,8.0113655,7.235030500000001,0.23333333333333334
+External all,no_injected_fault,download_goodput_mbps,8.37676976196606,9.275554058868465,0.23333333333333334
+External all,no_injected_fault,loaded_minus_idle_median_ms,35.435,23.224999999999994,0.20666666666666667
+External all,no_injected_fault,recovery_minus_loaded_median_ms,-38.32374999999999,-27.742999999999995,0.16
+External all,competing_traffic,idle_mean_ms,105.404875,122.13871875,0.14
+External all,competing_traffic,idle_median_ms,106.77025,111.86625000000001,0.2
+External all,competing_traffic,idle_p95_ms,158.655875,178.362875,0.18
+External all,competing_traffic,idle_min_ms,57.582,56.791,0.10666666666666667
+External all,competing_traffic,idle_std_ms,35.48486157417673,42.577313353012585,0.12
+External all,competing_traffic,idle_ttfb_median_ms,106.644,111.19125,0.19333333333333333
+External all,competing_traffic,idle_error_fraction,0.0,0.0,0.06
+External all,competing_traffic,idle_success_count,16.0,16.0,0.06
+External all,competing_traffic,loaded_mean_ms,754.5924615384615,830.2799166666666,0.07651006711409396
+External all,competing_traffic,loaded_median_ms,435.983,540.76975,0.10939597315436242
+External all,competing_traffic,loaded_p95_ms,1699.571775,1782.1165999999992,0.09126185685541822
+External all,competing_traffic,loaded_min_ms,142.808,165.7695,0.141744966442953
+External all,competing_traffic,loaded_std_ms,469.98861223563677,548.0422846735094,0.07372808278240874
+External all,competing_traffic,loaded_ttfb_median_ms,397.112,476.18975,0.11436241610738256
+External all,competing_traffic,loaded_error_fraction,0.3333333333333333,0.3,0.10666666666666667
+External all,competing_traffic,loaded_success_count,6.0,6.0,0.16666666666666666
+External all,competing_traffic,recovery_mean_ms,544.6329690476191,813.3753214285714,0.12666666666666668
+External all,competing_traffic,recovery_median_ms,268.1075,588.425,0.16666666666666666
+External all,competing_traffic,recovery_p95_ms,1249.0702,1584.6929249999998,0.13333333333333333
+External all,competing_traffic,recovery_min_ms,101.8745,146.647,0.11333333333333333
+External all,competing_traffic,recovery_std_ms,471.79476721765604,529.9119001487777,0.15333333333333332
+External all,competing_traffic,recovery_ttfb_median_ms,243.85950000000003,588.2774999999999,0.16666666666666666
+External all,competing_traffic,recovery_error_fraction,0.125,0.15625,0.04666666666666667
+External all,competing_traffic,recovery_success_count,14.0,13.5,0.04666666666666667
+External all,competing_traffic,download_bytes,843192.0,386920.0,0.06666666666666667
+External all,competing_traffic,download_seconds,18.000978,18.0010945,0.18
+External all,competing_traffic,download_goodput_mbps,0.3747291441783521,0.17194746538763134,0.06666666666666667
+External all,competing_traffic,loaded_minus_idle_median_ms,132.8025,164.6275,0.09114093959731544
+External all,competing_traffic,recovery_minus_loaded_median_ms,-96.80499999999998,-85.01274999999998,0.10442953020134228
+External all,noncongestion_loss,idle_mean_ms,132.5405,138.57015625,0.12
+External all,noncongestion_loss,idle_median_ms,101.55449999999999,104.2355,0.23333333333333334
+External all,noncongestion_loss,idle_p95_ms,352.69,346.847125,0.14666666666666667
+External all,noncongestion_loss,idle_min_ms,54.632999999999996,54.278499999999994,0.17333333333333334
+External all,noncongestion_loss,idle_std_ms,103.91443932776713,102.47903245421722,0.15333333333333332
+External all,noncongestion_loss,idle_ttfb_median_ms,100.40350000000001,103.98875,0.25333333333333335
+External all,noncongestion_loss,idle_error_fraction,0.0,0.0,0.0
+External all,noncongestion_loss,idle_success_count,16.0,16.0,0.0
+External all,noncongestion_loss,loaded_mean_ms,484.84589772727276,429.72763636363635,0.18666666666666668
+External all,noncongestion_loss,loaded_median_ms,108.2285,108.52875,0.12666666666666668
+External all,noncongestion_loss,loaded_p95_ms,1676.1896999999994,1221.047725,0.24666666666666667
+External all,noncongestion_loss,loaded_min_ms,57.1875,56.4765,0.12
+External all,noncongestion_loss,loaded_std_ms,648.1201808437374,532.1453888504861,0.23333333333333334
+External all,noncongestion_loss,loaded_ttfb_median_ms,107.094,106.60925,0.16
+External all,noncongestion_loss,loaded_error_fraction,0.1111111111111111,0.0,0.18666666666666668
+External all,noncongestion_loss,loaded_success_count,10.0,10.5,0.09333333333333334
+External all,noncongestion_loss,recovery_mean_ms,144.62971875,173.06803125,0.18
+External all,noncongestion_loss,recovery_median_ms,101.872,105.17775,0.36666666666666664
+External all,noncongestion_loss,recovery_p95_ms,365.29375,474.57962499999996,0.15333333333333332
+External all,noncongestion_loss,recovery_min_ms,54.6325,54.9535,0.22666666666666666
+External all,noncongestion_loss,recovery_std_ms,138.42930457842124,230.96264267040908,0.14
+External all,noncongestion_loss,recovery_ttfb_median_ms,101.23724999999999,104.77824999999999,0.3933333333333333
+External all,noncongestion_loss,recovery_error_fraction,0.0,0.0,0.08
+External all,noncongestion_loss,recovery_success_count,16.0,16.0,0.08
+External all,noncongestion_loss,download_bytes,5369252.0,5208300.0,0.23333333333333334
+External all,noncongestion_loss,download_seconds,18.000632,18.000521,0.22
+External all,noncongestion_loss,download_goodput_mbps,2.3861903117454784,2.314700789957535,0.23333333333333334
+External all,noncongestion_loss,loaded_minus_idle_median_ms,9.068750000000001,4.059499999999993,0.18
+External all,noncongestion_loss,recovery_minus_loaded_median_ms,-9.092999999999996,-4.656500000000001,0.14
+External all,rate_limit,idle_mean_ms,87.58590625,91.12290625,0.26666666666666666
+External all,rate_limit,idle_median_ms,98.01375,101.5635,0.24
+External all,rate_limit,idle_p95_ms,112.1515,112.530125,0.20666666666666667
+External all,rate_limit,idle_min_ms,54.162499999999994,54.554,0.24666666666666667
+External all,rate_limit,idle_std_ms,23.15187354297968,23.43932835503408,0.16666666666666666
+External all,rate_limit,idle_ttfb_median_ms,97.84649999999999,101.348,0.24666666666666667
+External all,rate_limit,idle_error_fraction,0.0,0.0,0.0
+External all,rate_limit,idle_success_count,16.0,16.0,0.0
+External all,rate_limit,loaded_mean_ms,418.57349999999997,467.75635714285715,0.12
+External all,rate_limit,loaded_median_ms,142.83749999999998,149.37824999999998,0.3333333333333333
+External all,rate_limit,loaded_p95_ms,1346.203075,1320.8667,0.08
+External all,rate_limit,loaded_min_ms,87.362,96.4375,0.16666666666666666
+External all,rate_limit,loaded_std_ms,512.8618850503386,496.0262951462015,0.07333333333333333
+External all,rate_limit,loaded_ttfb_median_ms,137.4735,142.0335,0.28
+External all,rate_limit,loaded_error_fraction,0.0,0.0,0.08
+External all,rate_limit,loaded_success_count,10.0,10.0,0.08666666666666667
+External all,rate_limit,recovery_mean_ms,88.35365625,91.31321875,0.22
+External all,rate_limit,recovery_median_ms,98.4785,100.93475000000001,0.20666666666666667
+External all,rate_limit,recovery_p95_ms,111.747375,113.732875,0.12666666666666668
+External all,rate_limit,recovery_min_ms,54.188500000000005,54.228500000000004,0.08666666666666667
+External all,rate_limit,recovery_std_ms,22.781906595898285,22.72070155704325,0.11333333333333333
+External all,rate_limit,recovery_ttfb_median_ms,98.34625,100.82400000000001,0.21333333333333335
+External all,rate_limit,recovery_error_fraction,0.0,0.0,0.013333333333333334
+External all,rate_limit,recovery_success_count,16.0,16.0,0.013333333333333334
+External all,rate_limit,download_bytes,8388608.0,8388608.0,0.20666666666666667
+External all,rate_limit,download_seconds,12.892137000000002,14.339812,0.2
+External all,rate_limit,download_goodput_mbps,5.205440661423616,4.680248780318476,0.20666666666666667
+External all,rate_limit,loaded_minus_idle_median_ms,49.954250000000016,53.19775000000001,0.22
+External all,rate_limit,recovery_minus_loaded_median_ms,-49.25,-59.54675,0.23333333333333334
+A,no_injected_fault,idle_mean_ms,85.83240624999999,93.519125,0.4266666666666667
+A,no_injected_fault,idle_median_ms,96.86725000000001,103.935,0.47333333333333333
+A,no_injected_fault,idle_p95_ms,112.264625,113.99975,0.2
+A,no_injected_fault,idle_min_ms,54.328,55.209,0.22
+A,no_injected_fault,idle_std_ms,23.095737450578007,22.227537748024268,0.2866666666666667
+A,no_injected_fault,idle_ttfb_median_ms,96.72375,103.825,0.4666666666666667
+A,no_injected_fault,idle_error_fraction,0.0,0.0,0.0
+A,no_injected_fault,idle_success_count,16.0,16.0,0.0
+A,no_injected_fault,loaded_mean_ms,355.8473611111111,402.9411666666667,0.13333333333333333
+A,no_injected_fault,loaded_median_ms,123.495,121.909,0.12666666666666668
+A,no_injected_fault,loaded_p95_ms,933.528175,991.5108,0.11333333333333333
+A,no_injected_fault,loaded_min_ms,61.966499999999996,59.991,0.12666666666666668
+A,no_injected_fault,loaded_std_ms,370.7471603991082,396.8953540144365,0.08666666666666667
+A,no_injected_fault,loaded_ttfb_median_ms,121.112,118.77,0.14666666666666667
+A,no_injected_fault,loaded_error_fraction,0.0,0.0,0.08666666666666667
+A,no_injected_fault,loaded_success_count,8.0,7.0,0.18666666666666668
+A,no_injected_fault,recovery_mean_ms,86.18168750000001,91.031875,0.2866666666666667
+A,no_injected_fault,recovery_median_ms,96.557,102.7365,0.32
+A,no_injected_fault,recovery_p95_ms,111.53025,112.79225,0.19333333333333333
+A,no_injected_fault,recovery_min_ms,54.4345,54.84,0.20666666666666667
+A,no_injected_fault,recovery_std_ms,23.002754323762883,23.217640412249047,0.1
+A,no_injected_fault,recovery_ttfb_median_ms,96.40875,102.613,0.31333333333333335
+A,no_injected_fault,recovery_error_fraction,0.0,0.0,0.0
+A,no_injected_fault,recovery_success_count,16.0,16.0,0.0
+A,no_injected_fault,download_bytes,8388608.0,8388608.0,0.12
+A,no_injected_fault,download_seconds,8.0113655,7.241431,0.2733333333333333
+A,no_injected_fault,download_goodput_mbps,8.37676976196606,9.26734840116546,0.2733333333333333
+A,no_injected_fault,loaded_minus_idle_median_ms,35.435,18.566000000000003,0.24666666666666667
+A,no_injected_fault,recovery_minus_loaded_median_ms,-38.32374999999999,-22.136000000000024,0.24
+A,competing_traffic,idle_mean_ms,105.404875,139.3074375,0.18666666666666668
+A,competing_traffic,idle_median_ms,106.77025,116.9215,0.21333333333333335
+A,competing_traffic,idle_p95_ms,158.655875,209.631,0.24
+A,competing_traffic,idle_min_ms,57.582,57.099,0.18666666666666668
+A,competing_traffic,idle_std_ms,35.48486157417673,52.08954545896032,0.12666666666666668
+A,competing_traffic,idle_ttfb_median_ms,106.644,115.686,0.21333333333333335
+A,competing_traffic,idle_error_fraction,0.0,0.0,0.09333333333333334
+A,competing_traffic,idle_success_count,16.0,16.0,0.09333333333333334
+A,competing_traffic,loaded_mean_ms,754.5924615384615,726.44,0.10630872483221476
+A,competing_traffic,loaded_median_ms,435.983,548.3675000000001,0.15006711409395973
+A,competing_traffic,loaded_p95_ms,1699.571775,1380.76755,0.13086854460093897
+A,competing_traffic,loaded_min_ms,142.808,221.277,0.1884563758389262
+A,competing_traffic,loaded_std_ms,469.98861223563677,395.48850451808585,0.16960093896713616
+A,competing_traffic,loaded_ttfb_median_ms,397.112,462.52,0.12348993288590604
+A,competing_traffic,loaded_error_fraction,0.3333333333333333,0.3333333333333333,0.18
+A,competing_traffic,loaded_success_count,6.0,6.0,0.18666666666666668
+A,competing_traffic,recovery_mean_ms,544.6329690476191,875.2155,0.22
+A,competing_traffic,recovery_median_ms,268.1075,807.0205000000001,0.22666666666666666
+A,competing_traffic,recovery_p95_ms,1249.0702,1722.367,0.19333333333333333
+A,competing_traffic,recovery_min_ms,101.8745,216.971,0.16
+A,competing_traffic,recovery_std_ms,471.79476721765604,530.637567570283,0.21333333333333335
+A,competing_traffic,recovery_ttfb_median_ms,243.85950000000003,780.969,0.23333333333333334
+A,competing_traffic,recovery_error_fraction,0.125,0.25,0.1
+A,competing_traffic,recovery_success_count,14.0,12.0,0.1
+A,competing_traffic,download_bytes,843192.0,277440.0,0.10666666666666667
+A,competing_traffic,download_seconds,18.000978,18.001084,0.19333333333333333
+A,competing_traffic,download_goodput_mbps,0.3747291441783521,0.1232992413123565,0.10666666666666667
+A,competing_traffic,loaded_minus_idle_median_ms,132.8025,156.7215,0.0942281879194631
+A,competing_traffic,recovery_minus_loaded_median_ms,-96.80499999999998,-71.351,0.13073825503355704
+A,noncongestion_loss,idle_mean_ms,132.5405,157.6381875,0.17333333333333334
+A,noncongestion_loss,idle_median_ms,101.55449999999999,105.4425,0.36666666666666664
+A,noncongestion_loss,idle_p95_ms,352.69,417.08875,0.16666666666666666
+A,noncongestion_loss,idle_min_ms,54.632999999999996,54.905,0.10666666666666667
+A,noncongestion_loss,idle_std_ms,103.91443932776713,139.24231690820446,0.13333333333333333
+A,noncongestion_loss,idle_ttfb_median_ms,100.40350000000001,105.1375,0.38666666666666666
+A,noncongestion_loss,idle_error_fraction,0.0,0.0,0.0
+A,noncongestion_loss,idle_success_count,16.0,16.0,0.0
+A,noncongestion_loss,loaded_mean_ms,484.84589772727276,441.1691875,0.16666666666666666
+A,noncongestion_loss,loaded_median_ms,108.2285,108.5725,0.18
+A,noncongestion_loss,loaded_p95_ms,1676.1896999999994,1414.9163999999992,0.20666666666666667
+A,noncongestion_loss,loaded_min_ms,57.1875,57.955,0.20666666666666667
+A,noncongestion_loss,loaded_std_ms,648.1201808437374,571.2109982312726,0.19333333333333333
+A,noncongestion_loss,loaded_ttfb_median_ms,107.094,107.009,0.18
+A,noncongestion_loss,loaded_error_fraction,0.1111111111111111,0.1333333333333333,0.18666666666666668
+A,noncongestion_loss,loaded_success_count,10.0,8.0,0.18666666666666668
+A,noncongestion_loss,recovery_mean_ms,144.62971875,179.101875,0.22666666666666666
+A,noncongestion_loss,recovery_median_ms,101.872,106.234,0.44666666666666666
+A,noncongestion_loss,recovery_p95_ms,365.29375,508.43375,0.22666666666666666
+A,noncongestion_loss,recovery_min_ms,54.6325,55.446000000000005,0.32
+A,noncongestion_loss,recovery_std_ms,138.42930457842124,247.4867575537818,0.18666666666666668
+A,noncongestion_loss,recovery_ttfb_median_ms,101.23724999999999,105.925,0.49333333333333335
+A,noncongestion_loss,recovery_error_fraction,0.0,0.0,0.1
+A,noncongestion_loss,recovery_success_count,16.0,16.0,0.1
+A,noncongestion_loss,download_bytes,5369252.0,5251072.0,0.15333333333333332
+A,noncongestion_loss,download_seconds,18.000632,18.000628,0.17333333333333334
+A,noncongestion_loss,download_goodput_mbps,2.3861903117454784,2.333733283186829,0.15333333333333332
+A,noncongestion_loss,loaded_minus_idle_median_ms,9.068750000000001,2.7680000000000007,0.3466666666666667
+A,noncongestion_loss,recovery_minus_loaded_median_ms,-9.092999999999996,-4.11099999999999,0.31333333333333335
+A,rate_limit,idle_mean_ms,87.58590625,93.5855,0.4066666666666667
+A,rate_limit,idle_median_ms,98.01375,102.685,0.38666666666666666
+A,rate_limit,idle_p95_ms,112.1515,119.536,0.32
+A,rate_limit,idle_min_ms,54.162499999999994,55.072,0.25333333333333335
+A,rate_limit,idle_std_ms,23.15187354297968,23.67843201859817,0.22666666666666666
+A,rate_limit,idle_ttfb_median_ms,97.84649999999999,102.573,0.38666666666666666
+A,rate_limit,idle_error_fraction,0.0,0.0,0.0
+A,rate_limit,idle_success_count,16.0,16.0,0.0
+A,rate_limit,loaded_mean_ms,418.57349999999997,531.0775384615384,0.22
+A,rate_limit,loaded_median_ms,142.83749999999998,149.9715,0.41333333333333333
+A,rate_limit,loaded_p95_ms,1346.203075,1568.243,0.24666666666666667
+A,rate_limit,loaded_min_ms,87.362,96.276,0.22666666666666666
+A,rate_limit,loaded_std_ms,512.8618850503386,611.8646014678477,0.22666666666666666
+A,rate_limit,loaded_ttfb_median_ms,137.4735,143.522,0.38
+A,rate_limit,loaded_error_fraction,0.0,0.0,0.14
+A,rate_limit,loaded_success_count,10.0,10.0,0.16666666666666666
+A,rate_limit,recovery_mean_ms,88.35365625,90.7805,0.2
+A,rate_limit,recovery_median_ms,98.4785,99.6015,0.22
+A,rate_limit,recovery_p95_ms,111.747375,111.67675,0.14666666666666667
+A,rate_limit,recovery_min_ms,54.188500000000005,54.258,0.11333333333333333
+A,rate_limit,recovery_std_ms,22.781906595898285,23.11819049530788,0.15333333333333332
+A,rate_limit,recovery_ttfb_median_ms,98.34625,99.431,0.22
+A,rate_limit,recovery_error_fraction,0.0,0.0,0.013333333333333334
+A,rate_limit,recovery_success_count,16.0,16.0,0.013333333333333334
+A,rate_limit,download_bytes,8388608.0,8388608.0,0.12666666666666668
+A,rate_limit,download_seconds,12.892137000000002,14.463876,0.28
+A,rate_limit,download_goodput_mbps,5.205440661423616,4.6397565908336045,0.28
+A,rate_limit,loaded_minus_idle_median_ms,49.954250000000016,51.61,0.24
+A,rate_limit,recovery_minus_loaded_median_ms,-49.25,-55.239,0.24
+B-weak,no_injected_fault,idle_mean_ms,85.83240624999999,93.07621875,0.33
+B-weak,no_injected_fault,idle_median_ms,96.86725000000001,102.80075,0.3433333333333333
+B-weak,no_injected_fault,idle_p95_ms,112.264625,117.876125,0.32666666666666666
+B-weak,no_injected_fault,idle_min_ms,54.328,54.407,0.18
+B-weak,no_injected_fault,idle_std_ms,23.095737450578007,23.76823665001023,0.18
+B-weak,no_injected_fault,idle_ttfb_median_ms,96.72375,102.62,0.3433333333333333
+B-weak,no_injected_fault,idle_error_fraction,0.0,0.0,0.0
+B-weak,no_injected_fault,idle_success_count,16.0,16.0,0.0
+B-weak,no_injected_fault,loaded_mean_ms,355.8473611111111,211.28221428571428,0.44
+B-weak,no_injected_fault,loaded_median_ms,123.495,117.98599999999999,0.25333333333333335
+B-weak,no_injected_fault,loaded_p95_ms,933.528175,521.0477499999997,0.37
+B-weak,no_injected_fault,loaded_min_ms,61.966499999999996,78.468,0.21
+B-weak,no_injected_fault,loaded_std_ms,370.7471603991082,191.58190194656703,0.36333333333333334
+B-weak,no_injected_fault,loaded_ttfb_median_ms,121.112,117.116,0.21333333333333335
+B-weak,no_injected_fault,loaded_error_fraction,0.0,0.0,0.07333333333333333
+B-weak,no_injected_fault,loaded_success_count,8.0,8.5,0.18333333333333332
+B-weak,no_injected_fault,recovery_mean_ms,86.18168750000001,90.32521875,0.23333333333333334
+B-weak,no_injected_fault,recovery_median_ms,96.557,98.56425,0.36666666666666664
+B-weak,no_injected_fault,recovery_p95_ms,111.53025,110.9125,0.25333333333333335
+B-weak,no_injected_fault,recovery_min_ms,54.4345,54.1215,0.25
+B-weak,no_injected_fault,recovery_std_ms,23.002754323762883,23.026787107368037,0.19
+B-weak,no_injected_fault,recovery_ttfb_median_ms,96.40875,98.44200000000001,0.36
+B-weak,no_injected_fault,recovery_error_fraction,0.0,0.0,0.0
+B-weak,no_injected_fault,recovery_success_count,16.0,16.0,0.0
+B-weak,no_injected_fault,download_bytes,8388608.0,8388608.0,0.006666666666666667
+B-weak,no_injected_fault,download_seconds,8.0113655,6.7452685,0.3433333333333333
+B-weak,no_injected_fault,download_goodput_mbps,8.37676976196606,9.952572558240043,0.3433333333333333
+B-weak,no_injected_fault,loaded_minus_idle_median_ms,35.435,23.128249999999994,0.36
+B-weak,no_injected_fault,recovery_minus_loaded_median_ms,-38.32374999999999,-20.4465,0.3233333333333333
+B-weak,competing_traffic,idle_mean_ms,105.404875,697.2707020833334,0.2733333333333333
+B-weak,competing_traffic,idle_median_ms,106.77025,542.1402499999999,0.24333333333333335
+B-weak,competing_traffic,idle_p95_ms,158.655875,1219.1775249999998,0.31666666666666665
+B-weak,competing_traffic,idle_min_ms,57.582,102.8535,0.21
+B-weak,competing_traffic,idle_std_ms,35.48486157417673,344.4220240719972,0.19
+B-weak,competing_traffic,idle_ttfb_median_ms,106.644,542.029,0.22666666666666666
+B-weak,competing_traffic,idle_error_fraction,0.0,0.0,0.1
+B-weak,competing_traffic,idle_success_count,16.0,16.0,0.1
+B-weak,competing_traffic,loaded_mean_ms,754.5924615384615,989.097,0.22651006711409397
+B-weak,competing_traffic,loaded_median_ms,435.983,467.89549999999997,0.2214765100671141
+B-weak,competing_traffic,loaded_p95_ms,1699.571775,2040.5985,0.2664319248826291
+B-weak,competing_traffic,loaded_min_ms,142.808,216.0215,0.1789709172259508
+B-weak,competing_traffic,loaded_std_ms,469.98861223563677,401.56079263727815,0.1396713615023474
+B-weak,competing_traffic,loaded_ttfb_median_ms,397.112,466.1355,0.2550335570469799
+B-weak,competing_traffic,loaded_error_fraction,0.3333333333333333,0.4097222222222222,0.21666666666666667
+B-weak,competing_traffic,loaded_success_count,6.0,5.0,0.14333333333333334
+B-weak,competing_traffic,recovery_mean_ms,544.6329690476191,821.1527583333334,0.15
+B-weak,competing_traffic,recovery_median_ms,268.1075,642.81225,0.22333333333333333
+B-weak,competing_traffic,recovery_p95_ms,1249.0702,1671.7219999999998,0.14333333333333334
+B-weak,competing_traffic,recovery_min_ms,101.8745,240.3205,0.22333333333333333
+B-weak,competing_traffic,recovery_std_ms,471.79476721765604,458.78579885997647,0.12333333333333334
+B-weak,competing_traffic,recovery_ttfb_median_ms,243.85950000000003,557.9269999999999,0.21
+B-weak,competing_traffic,recovery_error_fraction,0.125,0.1875,0.11333333333333333
+B-weak,competing_traffic,recovery_success_count,14.0,13.0,0.11333333333333333
+B-weak,competing_traffic,download_bytes,843192.0,290896.0,0.16
+B-weak,competing_traffic,download_seconds,18.000978,18.0010565,0.25666666666666665
+B-weak,competing_traffic,download_goodput_mbps,0.3747291441783521,0.12927266302193618,0.16
+B-weak,competing_traffic,loaded_minus_idle_median_ms,132.8025,210.32999999999998,0.17114093959731544
+B-weak,competing_traffic,recovery_minus_loaded_median_ms,-96.80499999999998,-98.11275,0.21532438478747204
+B-weak,noncongestion_loss,idle_mean_ms,132.5405,89.677625,0.7033333333333334
+B-weak,noncongestion_loss,idle_median_ms,101.55449999999999,101.70375,0.28
+B-weak,noncongestion_loss,idle_p95_ms,352.69,112.168,0.8266666666666667
+B-weak,noncongestion_loss,idle_min_ms,54.632999999999996,53.95,0.38333333333333336
+B-weak,noncongestion_loss,idle_std_ms,103.91443932776713,24.084417215872552,0.7933333333333333
+B-weak,noncongestion_loss,idle_ttfb_median_ms,100.40350000000001,101.63024999999999,0.26
+B-weak,noncongestion_loss,idle_error_fraction,0.0,0.0,0.0
+B-weak,noncongestion_loss,idle_success_count,16.0,16.0,0.0
+B-weak,noncongestion_loss,loaded_mean_ms,484.84589772727276,346.04284615384614,0.36666666666666664
+B-weak,noncongestion_loss,loaded_median_ms,108.2285,116.10300000000001,0.27666666666666667
+B-weak,noncongestion_loss,loaded_p95_ms,1676.1896999999994,955.2759999999996,0.48
+B-weak,noncongestion_loss,loaded_min_ms,57.1875,55.9935,0.26
+B-weak,noncongestion_loss,loaded_std_ms,648.1201808437374,359.3213302118676,0.48333333333333334
+B-weak,noncongestion_loss,loaded_ttfb_median_ms,107.094,113.8395,0.2966666666666667
+B-weak,noncongestion_loss,loaded_error_fraction,0.1111111111111111,0.0,0.6266666666666667
+B-weak,noncongestion_loss,loaded_success_count,10.0,11.0,0.36666666666666664
+B-weak,noncongestion_loss,recovery_mean_ms,144.62971875,94.2176875,0.56
+B-weak,noncongestion_loss,recovery_median_ms,101.872,101.9405,0.14333333333333334
+B-weak,noncongestion_loss,recovery_p95_ms,365.29375,113.652625,0.5666666666666667
+B-weak,noncongestion_loss,recovery_min_ms,54.6325,54.212,0.2966666666666667
+B-weak,noncongestion_loss,recovery_std_ms,138.42930457842124,24.16419801016613,0.5533333333333333
+B-weak,noncongestion_loss,recovery_ttfb_median_ms,101.23724999999999,101.80775,0.17666666666666667
+B-weak,noncongestion_loss,recovery_error_fraction,0.0,0.0,0.06
+B-weak,noncongestion_loss,recovery_success_count,16.0,16.0,0.06
+B-weak,noncongestion_loss,download_bytes,5369252.0,8388608.0,0.8666666666666667
+B-weak,noncongestion_loss,download_seconds,18.000632,10.828611500000001,0.94
+B-weak,noncongestion_loss,download_goodput_mbps,2.3861903117454784,6.199122998583864,0.94
+B-weak,noncongestion_loss,loaded_minus_idle_median_ms,9.068750000000001,22.432249999999996,0.22666666666666666
+B-weak,noncongestion_loss,recovery_minus_loaded_median_ms,-9.092999999999996,-22.341249999999995,0.2633333333333333
+B-weak,rate_limit,idle_mean_ms,87.58590625,88.94378125,0.28
+B-weak,rate_limit,idle_median_ms,98.01375,99.593,0.30333333333333334
+B-weak,rate_limit,idle_p95_ms,112.1515,111.18625,0.22333333333333333
+B-weak,rate_limit,idle_min_ms,54.162499999999994,54.419,0.2733333333333333
+B-weak,rate_limit,idle_std_ms,23.15187354297968,23.1279461195254,0.14666666666666667
+B-weak,rate_limit,idle_ttfb_median_ms,97.84649999999999,99.4805,0.30333333333333334
+B-weak,rate_limit,idle_error_fraction,0.0,0.0,0.0
+B-weak,rate_limit,idle_success_count,16.0,16.0,0.0
+B-weak,rate_limit,loaded_mean_ms,418.57349999999997,375.46473351648353,0.36
+B-weak,rate_limit,loaded_median_ms,142.83749999999998,139.54749999999999,0.24333333333333335
+B-weak,rate_limit,loaded_p95_ms,1346.203075,1024.2423749999998,0.42333333333333334
+B-weak,rate_limit,loaded_min_ms,87.362,71.985,0.35
+B-weak,rate_limit,loaded_std_ms,512.8618850503386,389.5577803964495,0.42333333333333334
+B-weak,rate_limit,loaded_ttfb_median_ms,137.4735,129.7605,0.37666666666666665
+B-weak,rate_limit,loaded_error_fraction,0.0,0.0,0.16
+B-weak,rate_limit,loaded_success_count,10.0,9.0,0.19666666666666666
+B-weak,rate_limit,recovery_mean_ms,88.35365625,91.41359374999999,0.4166666666666667
+B-weak,rate_limit,recovery_median_ms,98.4785,102.53725,0.4033333333333333
+B-weak,rate_limit,recovery_p95_ms,111.747375,113.978625,0.3466666666666667
+B-weak,rate_limit,recovery_min_ms,54.188500000000005,54.201,0.23666666666666666
+B-weak,rate_limit,recovery_std_ms,22.781906595898285,21.434934834146766,0.29
+B-weak,rate_limit,recovery_ttfb_median_ms,98.34625,102.40325,0.4033333333333333
+B-weak,rate_limit,recovery_error_fraction,0.0,0.0,0.013333333333333334
+B-weak,rate_limit,recovery_success_count,16.0,16.0,0.013333333333333334
+B-weak,rate_limit,download_bytes,8388608.0,8388608.0,0.22
+B-weak,rate_limit,download_seconds,12.892137000000002,8.800032999999999,0.52
+B-weak,rate_limit,download_goodput_mbps,5.205440661423616,7.62942797794034,0.52
+B-weak,rate_limit,loaded_minus_idle_median_ms,49.954250000000016,36.53199999999999,0.36333333333333334
+B-weak,rate_limit,recovery_minus_loaded_median_ms,-49.25,-36.85799999999999,0.36666666666666664
+B-strong,no_injected_fault,idle_mean_ms,85.83240624999999,91.6021875,0.34923076923076923
+B-strong,no_injected_fault,idle_median_ms,96.86725000000001,102.5985,0.3830769230769231
+B-strong,no_injected_fault,idle_p95_ms,112.264625,110.56025,0.1564102564102564
+B-strong,no_injected_fault,idle_min_ms,54.328,54.032,0.30666666666666664
+B-strong,no_injected_fault,idle_std_ms,23.095737450578007,22.9523957814729,0.1723076923076923
+B-strong,no_injected_fault,idle_ttfb_median_ms,96.72375,102.484,0.3830769230769231
+B-strong,no_injected_fault,idle_error_fraction,0.0,0.0,0.0
+B-strong,no_injected_fault,idle_success_count,16.0,16.0,0.0
+B-strong,no_injected_fault,loaded_mean_ms,355.8473611111111,339.62075,0.2312820512820513
+B-strong,no_injected_fault,loaded_median_ms,123.495,134.497,0.2558974358974359
+B-strong,no_injected_fault,loaded_p95_ms,933.528175,983.612,0.15333333333333332
+B-strong,no_injected_fault,loaded_min_ms,61.966499999999996,95.295,0.23846153846153847
+B-strong,no_injected_fault,loaded_std_ms,370.7471603991082,395.2991968336558,0.13333333333333333
+B-strong,no_injected_fault,loaded_ttfb_median_ms,121.112,127.879,0.22923076923076924
+B-strong,no_injected_fault,loaded_error_fraction,0.0,0.0,0.03333333333333333
+B-strong,no_injected_fault,loaded_success_count,8.0,9.0,0.24461538461538462
+B-strong,no_injected_fault,recovery_mean_ms,86.18168750000001,88.937125,0.18205128205128204
+B-strong,no_injected_fault,recovery_median_ms,96.557,99.0495,0.2153846153846154
+B-strong,no_injected_fault,recovery_p95_ms,111.53025,111.82225,0.2312820512820513
+B-strong,no_injected_fault,recovery_min_ms,54.4345,53.424,0.3425641025641026
+B-strong,no_injected_fault,recovery_std_ms,23.002754323762883,26.050012793228024,0.3851282051282051
+B-strong,no_injected_fault,recovery_ttfb_median_ms,96.40875,98.945,0.2153846153846154
+B-strong,no_injected_fault,recovery_error_fraction,0.0,0.0,0.0
+B-strong,no_injected_fault,recovery_success_count,16.0,16.0,0.0
+B-strong,no_injected_fault,download_bytes,8388608.0,8388608.0,0.006666666666666667
+B-strong,no_injected_fault,download_seconds,8.0113655,7.303214,0.18512820512820513
+B-strong,no_injected_fault,download_goodput_mbps,8.37676976196606,9.188949413230942,0.18512820512820513
+B-strong,no_injected_fault,loaded_minus_idle_median_ms,35.435,32.11150000000001,0.221025641025641
+B-strong,no_injected_fault,recovery_minus_loaded_median_ms,-38.32374999999999,-43.24350000000001,0.221025641025641
+B-strong,competing_traffic,idle_mean_ms,105.404875,93.044375,0.22
+B-strong,competing_traffic,idle_median_ms,106.77025,103.2855,0.22615384615384615
+B-strong,competing_traffic,idle_p95_ms,158.655875,126.35325,0.10974358974358975
+B-strong,competing_traffic,idle_min_ms,57.582,55.333,0.2548717948717949
+B-strong,competing_traffic,idle_std_ms,35.48486157417673,27.712114869265097,0.19435897435897437
+B-strong,competing_traffic,idle_ttfb_median_ms,106.644,103.184,0.2194871794871795
+B-strong,competing_traffic,idle_error_fraction,0.0,0.0,0.1
+B-strong,competing_traffic,idle_success_count,16.0,16.0,0.1
+B-strong,competing_traffic,loaded_mean_ms,754.5924615384615,862.5503333333334,0.19153329891584925
+B-strong,competing_traffic,loaded_median_ms,435.983,495.1845,0.14145585957666496
+B-strong,competing_traffic,loaded_p95_ms,1699.571775,1924.63625,0.21180931744312026
+B-strong,competing_traffic,loaded_min_ms,142.808,130.241,0.26174496644295303
+B-strong,competing_traffic,loaded_std_ms,469.98861223563677,628.5562661237576,0.28927410617551463
+B-strong,competing_traffic,loaded_ttfb_median_ms,397.112,489.8595,0.12958182756840475
+B-strong,competing_traffic,loaded_error_fraction,0.3333333333333333,0.1999999999999999,0.38666666666666666
+B-strong,competing_traffic,loaded_success_count,6.0,7.0,0.4066666666666667
+B-strong,competing_traffic,recovery_mean_ms,544.6329690476191,217.076,0.1594871794871795
+B-strong,competing_traffic,recovery_median_ms,268.1075,113.343,0.16666666666666666
+B-strong,competing_traffic,recovery_p95_ms,1249.0702,608.38575,0.1794871794871795
+B-strong,competing_traffic,recovery_min_ms,101.8745,55.184,0.2512820512820513
+B-strong,competing_traffic,recovery_std_ms,471.79476721765604,483.0715935755376,0.1641025641025641
+B-strong,competing_traffic,recovery_ttfb_median_ms,243.85950000000003,106.083,0.17333333333333334
+B-strong,competing_traffic,recovery_error_fraction,0.125,0.0625,0.17282051282051283
+B-strong,competing_traffic,recovery_success_count,14.0,15.0,0.17282051282051283
+B-strong,competing_traffic,download_bytes,843192.0,1187840.0,0.15794871794871795
+B-strong,competing_traffic,download_seconds,18.000978,18.001136,0.26564102564102565
+B-strong,competing_traffic,download_goodput_mbps,0.3747291441783521,0.5279139606552237,0.15794871794871795
+B-strong,competing_traffic,loaded_minus_idle_median_ms,132.8025,112.55050000000004,0.1461022199277233
+B-strong,competing_traffic,recovery_minus_loaded_median_ms,-96.80499999999998,-82.41899999999998,0.1486835312338668
+B-strong,noncongestion_loss,idle_mean_ms,132.5405,213.131625,0.4794871794871795
+B-strong,noncongestion_loss,idle_median_ms,101.55449999999999,104.069,0.18256410256410258
+B-strong,noncongestion_loss,idle_p95_ms,352.69,661.2955,0.5461538461538461
+B-strong,noncongestion_loss,idle_min_ms,54.632999999999996,54.266,0.3394871794871795
+B-strong,noncongestion_loss,idle_std_ms,103.91443932776713,266.79491629426684,0.4492307692307692
+B-strong,noncongestion_loss,idle_ttfb_median_ms,100.40350000000001,103.9545,0.22512820512820514
+B-strong,noncongestion_loss,idle_error_fraction,0.0,0.0,0.0
+B-strong,noncongestion_loss,idle_success_count,16.0,16.0,0.0
+B-strong,noncongestion_loss,loaded_mean_ms,484.84589772727276,487.8161875,0.1358974358974359
+B-strong,noncongestion_loss,loaded_median_ms,108.2285,106.096,0.19794871794871796
+B-strong,noncongestion_loss,loaded_p95_ms,1676.1896999999994,1238.2745,0.20923076923076922
+B-strong,noncongestion_loss,loaded_min_ms,57.1875,54.805,0.36205128205128206
+B-strong,noncongestion_loss,loaded_std_ms,648.1201808437374,543.5046361581051,0.22666666666666666
+B-strong,noncongestion_loss,loaded_ttfb_median_ms,107.094,104.6425,0.2723076923076923
+B-strong,noncongestion_loss,loaded_error_fraction,0.1111111111111111,0.1428571428571429,0.0882051282051282
+B-strong,noncongestion_loss,loaded_success_count,10.0,10.0,0.13743589743589743
+B-strong,noncongestion_loss,recovery_mean_ms,144.62971875,225.6729375,0.5194871794871795
+B-strong,noncongestion_loss,recovery_median_ms,101.872,106.03,0.4758974358974359
+B-strong,noncongestion_loss,recovery_p95_ms,365.29375,813.94425,0.5025641025641026
+B-strong,noncongestion_loss,recovery_min_ms,54.6325,54.792,0.32666666666666666
+B-strong,noncongestion_loss,recovery_std_ms,138.42930457842124,289.1322911471968,0.3892307692307692
+B-strong,noncongestion_loss,recovery_ttfb_median_ms,101.23724999999999,105.252,0.4625641025641026
+B-strong,noncongestion_loss,recovery_error_fraction,0.0,0.0,0.17076923076923076
+B-strong,noncongestion_loss,recovery_success_count,16.0,16.0,0.17076923076923076
+B-strong,noncongestion_loss,download_bytes,5369252.0,3449864.0,0.7697435897435897
+B-strong,noncongestion_loss,download_seconds,18.000632,18.000589,0.26666666666666666
+B-strong,noncongestion_loss,download_goodput_mbps,2.3861903117454784,1.5332443535078653,0.7697435897435897
+B-strong,noncongestion_loss,loaded_minus_idle_median_ms,9.068750000000001,4.416000000000011,0.1676923076923077
+B-strong,noncongestion_loss,recovery_minus_loaded_median_ms,-9.092999999999996,-2.7620000000000005,0.2712820512820513
+B-strong,rate_limit,idle_mean_ms,87.58590625,88.18656250000001,0.18256410256410258
+B-strong,rate_limit,idle_median_ms,98.01375,97.794,0.20307692307692307
+B-strong,rate_limit,idle_p95_ms,112.1515,111.2415,0.18564102564102564
+B-strong,rate_limit,idle_min_ms,54.162499999999994,54.45,0.30974358974358973
+B-strong,rate_limit,idle_std_ms,23.15187354297968,23.40146494337681,0.16307692307692306
+B-strong,rate_limit,idle_ttfb_median_ms,97.84649999999999,97.664,0.20307692307692307
+B-strong,rate_limit,idle_error_fraction,0.0,0.0,0.0
+B-strong,rate_limit,idle_success_count,16.0,16.0,0.0
+B-strong,rate_limit,loaded_mean_ms,418.57349999999997,482.64358333333337,0.2153846153846154
+B-strong,rate_limit,loaded_median_ms,142.83749999999998,186.1295,0.5492307692307692
+B-strong,rate_limit,loaded_p95_ms,1346.203075,1177.78525,0.20564102564102565
+B-strong,rate_limit,loaded_min_ms,87.362,103.727,0.4958974358974359
+B-strong,rate_limit,loaded_std_ms,512.8618850503386,441.0240124165263,0.18564102564102564
+B-strong,rate_limit,loaded_ttfb_median_ms,137.4735,173.444,0.5456410256410257
+B-strong,rate_limit,loaded_error_fraction,0.0,0.0,0.2076923076923077
+B-strong,rate_limit,loaded_success_count,10.0,12.0,0.2856410256410256
+B-strong,rate_limit,recovery_mean_ms,88.35365625,92.825,0.2287179487179487
+B-strong,rate_limit,recovery_median_ms,98.4785,99.3715,0.1564102564102564
+B-strong,rate_limit,recovery_p95_ms,111.747375,112.5325,0.1841025641025641
+B-strong,rate_limit,recovery_min_ms,54.188500000000005,54.205000000000005,0.19333333333333333
+B-strong,rate_limit,recovery_std_ms,22.781906595898285,22.662015854936097,0.19076923076923077
+B-strong,rate_limit,recovery_ttfb_median_ms,98.34625,99.2445,0.16
+B-strong,rate_limit,recovery_error_fraction,0.0,0.0,0.013333333333333334
+B-strong,rate_limit,recovery_success_count,16.0,16.0,0.013333333333333334
+B-strong,rate_limit,download_bytes,8388608.0,5359296.0,0.6861538461538461
+B-strong,rate_limit,download_seconds,12.892137000000002,18.000466,0.6297435897435898
+B-strong,rate_limit,download_goodput_mbps,5.205440661423616,2.381847669943656,0.6861538461538461
+B-strong,rate_limit,loaded_minus_idle_median_ms,49.954250000000016,91.79,0.4687179487179487
+B-strong,rate_limit,recovery_minus_loaded_median_ms,-49.25,-89.27499999999998,0.5394871794871795
